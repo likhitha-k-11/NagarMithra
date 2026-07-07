@@ -1,0 +1,6 @@
+{
+  "name": "NagarMithra – Your AI Civic Companion",
+  "description": "An AI-powered civic companion helping citizens report and track local issues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
